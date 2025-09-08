@@ -1,0 +1,325 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>IELTS Reading Practice</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 20px;
+            background-color: #f4f4f4;
+        }
+        .container {
+            display: flex;
+            gap: 20px;
+            max-width: 1200px;
+            margin: 0 auto;
+            height: 80vh;
+        }
+        .passage, .questions {
+            flex: 1;
+            background: white;
+            padding: 20px;
+            border-radius: 5px;
+            box-shadow: 0 0 10px rgba(0,0,0,0.1);
+            overflow-y: auto;
+        }
+        .passage {
+            border-right: 1px solid #ccc;
+        }
+        .passage p {
+            line-height: 1.6;
+            user-select: text;
+        }
+        .passage p::selection {
+            background: yellow;
+        }
+        .questions h2 {
+            margin-top: 0;
+        }
+        .question {
+            margin-bottom: 20px;
+        }
+        .question label {
+            display: block;
+            margin: 5px 0;
+        }
+        .question input[type="radio"] {
+            margin-right: 10px;
+        }
+        .question input[type="text"] {
+            width: 100%;
+            padding: 5px;
+            margin-top: 5px;
+        }
+        .submit-btn {
+            background: #007bff;
+            color: white;
+            padding: 10px 20px;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+        .submit-btn:hover {
+            background: #0056b3;
+        }
+        .submit-btn:disabled {
+            background: #ccc;
+            cursor: not-allowed;
+        }
+        .feedback {
+            margin-top: 10px;
+            color: green;
+        }
+        .timer {
+            position: fixed;
+            top: 20px;
+            right: 20px;
+            font-size: 18px;
+            font-weight: bold;
+        }
+        .disabled {
+            pointer-events: none;
+            opacity: 0.6;
+        }
+    </style>
+</head>
+<body>
+    <div class="timer">Time: <span id="timer">60:00</span></div>
+    <div class="container">
+        <div class="passage">
+            <h2>Reading Passage 1: The History of the Picnic</h2>
+            <p>
+                Picnics became popular in France in the 18th century. A favourite pastime of the upper classes,
+                they were initially purely indoor affairs, held at home or in hired rooms. It was assumed that
+                invited guests would contribute – they could either bring a dish or pay a share of the overall
+                cost. These picnics were often marked by conversation and wit and, as such, were associated
+                with intellectual refinement. At larger gatherings, there was also music, with the result that
+                ‘picnic’ came to mean the same as a ball or party. Picnics were, however, nothing if not
+                adaptable. When the first restaurants appeared, picnickers quickly began going to them and
+                having their picnics there.
+            </p>
+            <p>
+                The French Revolution in 1789 changed everything, with many wealthy French aristocrats
+                fleeing abroad. Some went to Austria, others to Prussia or even America, but the majority chose
+                to go to England. Settling mainly in London, some were now in need of money, but they did their
+                best to maintain their old way of life – and in doing so, introduced the picnic to England. This led
+                to several important developments. The first, and shortest-lived, was that the picnic became
+                decidedly less refined and noisier. This was thanks to a group of around 200 wealthy young
+                people who loved France and French culture and, in late 1801, founded the ‘Pic Nic Society’.
+                Held in hired rooms on Tottenham Street in London, the society’s gatherings were intended to
+                impress. Every member was required to bring a costly dish and something to drink. As The
+                Times newspaper reported, each member tried to outdo the others in luxury and expense. After
+                dinner, the principal entertainment was always a play. The productions were, admittedly, quite
+                basic: the stage was small and crudely built, unlike in a theatre, and the actors were never
+                professionals. But even so, they were wildly popular.
+            </p>
+            <p>
+                Another development in England in the 1800s was more profound. Picnics were adopted by the
+                emerging middle classes and moved outside. What caused this change is unclear, but the most
+                likely explanation is that the English simply applied a fashionable French word to a pre-existing
+                practice, without being aware of what it meant. One of the results was that music ceased to be
+                provided at picnics, which became just rather plain, open-air meals to which people were invited
+                by a host. Another was that it became both more ‘genteel’ and – thanks to the idealisation of the
+                countryside – more innocent.
+            </p>
+            <p>
+                In the decades which followed, this form of picnic found its way to the United States. As was
+                only to be expected, it remained a refined activity most popular with the middle classes in cities;
+                but unlike in England, its setting was associated more with a flight from civilisation than with
+                childlike simplicity. Though still tinged with innocence, paintings of picnics by well-known
+                American artists – such as those by Winslow Homer – tended, therefore, to contain fewer gently
+                rolling fields than shown by English artists and instead had more gnarled trees and rough
+                mountains. Picnics in the open air were less well received elsewhere, however.
+            </p>
+            <p>
+                Though the restoration of the French monarchy was accompanied by the return of picnicking to
+                France, their indoor version still predominated, especially among the aristocracy. But the legacy
+                of revolutionary equality in France also opened up the picnic there to others lower down the social
+                scale. By the mid-19th century, even members of the working classes in France were starting to
+                adopt the practice. When outdoor picnics eventually did begin to gain ground in France, they
+                were regarded with considered suspicion. Perhaps because of a growing reaction in France
+                against the Romantic idealisation of nature, they were not seen as innocent and wholesome, as
+                they were in England and the United States.
+            </p>
+            <p>
+                In general, not until the early 20th century did the outdoor picnic prevail over the indoor kind.
+                Particularly in England, the development of different forms of transport and the acceleration of
+                social change made the countryside accessible to a far greater proportion of the population.
+                Before long, the popularity of the picnic had grown so much that specialist picnic baskets were
+                being produced for the mass market and their contents were becoming more standardised.
+                Over the last 100 years, picnics have undergone still further changes – largely as a result of the
+                international availability of a huge variety of food to be transported over long distances. Picnics
+                will undoubtedly continue to evolve in the future. Shifting patterns of trade will almost certainly
+                continue to change the foods we pack for a picnic. But whatever happens, one thing is certain:
+                as long as there are friends with whom to share a meal, there will be few things so pleasant as a
+                picnic lunch.
+            </p>
+        </div>
+        <div class="questions">
+            <h2>Questions 1-16</h2>
+            <div class="question">
+                <strong>1. The first picnics in 18th-century France were held in parks.</strong>
+                <label><input type="radio" name="q1" value="true"> TRUE</label>
+                <label><input type="radio" name="q1" value="false"> FALSE</label>
+                <label><input type="radio" name="q1" value="not given"> NOT GIVEN</label>
+            </div>
+            <div class="question">
+                <strong>2. People who attended early French picnics were expected to bring food or help with the expense.</strong>
+                <label><input type="radio" name="q2" value="true"> TRUE</label>
+                <label><input type="radio" name="q2" value="false"> FALSE</label>
+                <label><input type="radio" name="q2" value="not given"> NOT GIVEN</label>
+            </div>
+            <div class="question">
+                <strong>3. The hosts of early French picnics often asked their guests to play music.</strong>
+                <label><input type="radio" name="q3" value="true"> TRUE</label>
+                <label><input type="radio" name="q3" value="false"> FALSE</label>
+                <label><input type="radio" name="q3" value="not given"> NOT GIVEN</label>
+            </div>
+            <div class="question">
+                <strong>4. The picnic was brought to England by aristocrats escaping the French Revolution.</strong>
+                <label><input type="radio" name="q4" value="true"> TRUE</label>
+                <label><input type="radio" name="q4" value="false"> FALSE</label>
+                <label><input type="radio" name="q4" value="not given"> NOT GIVEN</label>
+            </div>
+            <div class="question">
+                <strong>5. Many complaints were received about the noise at the first English picnics.</strong>
+                <label><input type="radio" name="q5" value="true"> TRUE</label>
+                <label><input type="radio" name="q5" value="false"> FALSE</label>
+                <label><input type="radio" name="q5" value="not given"> NOT GIVEN</label>
+            </div>
+            <div class="question">
+                <strong>6. People who wanted to join the Pic Nic Society had to have the approval of existing members.</strong>
+                <label><input type="radio" name="q6" value="true"> TRUE</label>
+                <label><input type="radio" name="q6" value="false"> FALSE</label>
+                <label><input type="radio" name="q6" value="not given"> NOT GIVEN</label>
+            </div>
+            <div class="question">
+                <strong>7. The picnics held by the Pic Nic Society were extravagant events.</strong>
+                <label><input type="radio" name="q7" value="true"> TRUE</label>
+                <label><input type="radio" name="q7" value="false"> FALSE</label>
+                <label><input type="radio" name="q7" value="not given"> NOT GIVEN</label>
+            </div>
+            <div class="question">
+                <strong>8. The picnics given by the Pic Nic Society took place in theatres.</strong>
+                <label><input type="radio" name="q8" value="true"> TRUE</label>
+                <label><input type="radio" name="q8" value="false"> FALSE</label>
+                <label><input type="radio" name="q8" value="not given"> NOT GIVEN</label>
+            </div>
+            <div class="question">
+                <strong>9. In England in the 1800s, picnics began to be held ________.</strong>
+                <input type="text" id="q9" placeholder="Enter one word">
+            </div>
+            <div class="question">
+                <strong>10. Picnics no longer usually included ________ for entertainment.</strong>
+                <input type="text" id="q10" placeholder="Enter one word">
+            </div>
+            <div class="question">
+                <strong>11. In the USA, picnics were a favourite activity for people living in ________.</strong>
+                <input type="text" id="q11" placeholder="Enter one word">
+            </div>
+            <div class="question">
+                <strong>12. American ________ of picnics were different from those by English artists.</strong>
+                <input type="text" id="q12" placeholder="Enter one word">
+            </div>
+            <div class="question">
+                <strong>13. In France, indoor picnics were still preferred by members of the ________.</strong>
+                <input type="text" id="q13" placeholder="Enter one word">
+            </div>
+            <div class="question">
+                <strong>14. In the 20th century, new kinds of ________ meant that picnics in the countryside became more common.</strong>
+                <input type="text" id="q14" placeholder="Enter one word">
+            </div>
+            <div class="question">
+                <strong>15. ________ designed especially for use by picnickers were widely sold.</strong>
+                <input type="text" id="q15" placeholder="Enter one word">
+            </div>
+            <div class="question">
+                <strong>16. There is now greater ________ in the food that is used for picnics.</strong>
+                <input type="text" id="q16" placeholder="Enter one word">
+            </div>
+            <button class="submit-btn" onclick="checkAnswers()">Submit Answers</button>
+            <div class="feedback" id="feedback"></div>
+        </div>
+    </div>
+
+    <script>
+        // Timer for 60 minutes
+        let timeLeft = 60 * 60;
+        const timerDisplay = document.getElementById('timer');
+        const questionsSection = document.querySelector('.questions');
+        const submitButton = document.querySelector('.submit-btn');
+        const timerInterval = setInterval(() => {
+            let minutes = Math.floor(timeLeft / 60);
+            let seconds = timeLeft % 60;
+            timerDisplay.textContent = `${minutes}:${seconds < 10 ? '0' : ''}${seconds}`;
+            timeLeft--;
+            if (timeLeft < 0) {
+                clearInterval(timerInterval);
+                timerDisplay.textContent = "Time's up!";
+                questionsSection.classList.add('disabled');
+                submitButton.disabled = true;
+            }
+        }, 1000);
+
+        // Check answers
+        function checkAnswers() {
+            if (timeLeft < 0) {
+                document.getElementById('feedback').innerHTML = 'Time is up! No more submissions allowed.';
+                return;
+            }
+            let feedback = document.getElementById('feedback');
+            let answers = {
+                q1: document.querySelector('input[name="q1"]:checked')?.value,
+                q2: document.querySelector('input[name="q2"]:checked')?.value,
+                q3: document.querySelector('input[name="q3"]:checked')?.value,
+                q4: document.querySelector('input[name="q4"]:checked')?.value,
+                q5: document.querySelector('input[name="q5"]:checked')?.value,
+                q6: document.querySelector('input[name="q6"]:checked')?.value,
+                q7: document.querySelector('input[name="q7"]:checked')?.value,
+                q8: document.querySelector('input[name="q8"]:checked')?.value,
+                q9: document.getElementById('q9').value.trim().toLowerCase(),
+                q10: document.getElementById('q10').value.trim().toLowerCase(),
+                q11: document.getElementById('q11').value.trim().toLowerCase(),
+                q12: document.getElementById('q12').value.trim().toLowerCase(),
+                q13: document.getElementById('q13').value.trim().toLowerCase(),
+                q14: document.getElementById('q14').value.trim().toLowerCase(),
+                q15: document.getElementById('q15').value.trim().toLowerCase(),
+                q16: document.getElementById('q16').value.trim().toLowerCase()
+            };
+
+            let correctAnswers = {
+                q1: 'false', // Passage says indoor, not parks
+                q2: 'true',  // Guests brought dish or paid
+                q3: 'not given', // No mention of guests playing music
+                q4: 'true',  // Aristocrats introduced picnic to England
+                q5: 'not given', // No mention of complaints about noise
+                q6: 'not given', // No mention of approval process
+                q7: 'true',  // Pic Nic Society events were extravagant
+                q8: 'false', // Held in hired rooms, not theatres
+                q9: 'outside',
+                q10: 'music',
+                q11: 'cities',
+                q12: 'paintings',
+                q13: 'aristocracy',
+                q14: 'transport',
+                q15: 'baskets',
+                q16: 'variety'
+            };
+
+            let result = '';
+            for (let i = 1; i <= 16; i++) {
+                let key = `q${i}`;
+                if (answers[key] === correctAnswers[key]) {
+                    result += `Question ${i}: Correct!<br>`;
+                } else {
+                    result += `Question ${i}: Incorrect. The correct answer is "${correctAnswers[key]}".<br>`;
+                }
+            }
+            feedback.innerHTML = result;
+        } 
+    </script>
+</body>
+</html>
